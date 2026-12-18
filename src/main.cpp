@@ -13,6 +13,12 @@ constexpr const char* kProgramName = "watermark";
 
 }  // namespace
 
+/**
+ * Запускает обработку: разбирает параметры, накладывает знак и сохраняет BMP.
+ * @param argc Количество аргументов командной строки.
+ * @param argv Массив аргументов командной строки.
+ * @return 0 при успехе, 1 при ошибке обработки, 2 при ошибке параметров.
+ */
 int main(int argc, char* argv[]) {
     const auto options = args::Parse(argc, argv);
 

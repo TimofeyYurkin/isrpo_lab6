@@ -30,6 +30,12 @@ struct Error {
     std::string detail;
 };
 
+/**
+ * Разбирает аргументы командной строки программы.
+ * @param argc Количество аргументов.
+ * @param argv Массив аргументов.
+ * @return Настройки запуска или описание ошибки разбора.
+ */
 std::expected<Options, Error> Parse(int argc, const char* const* argv);
 
 }  // namespace args
